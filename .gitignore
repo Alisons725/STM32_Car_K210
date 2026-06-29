@@ -1,0 +1,29 @@
+# Keil uVision 编译产物
+*.o
+*.d
+*.crf
+*.htm
+*.axf
+*.bin
+*.hex
+*.lst
+*.map
+*.dep
+JLinkLog.txt
+JLinkSettings.ini
+
+# Keil 用户配置（含个人路径信息，不建议上传）
+*.uvguix.*
+*.bak
+*.tmp
+
+# IDE / 系统文件
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# K210 相关
+*.kmodel
+__pycache__/
+*.pyc
